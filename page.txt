@@ -1,0 +1,14 @@
+### Heirarchy of Database ###
+
+BlockId
+- filename
+- num
+
+Page
+- bytes
+- size
+
+FileMgr
+- datadir
+- blocksize
+- openedFiles
